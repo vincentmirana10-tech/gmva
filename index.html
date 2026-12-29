@@ -705,6 +705,29 @@
       color: var(--navy-dark);
     }
 
+    .top-link {
+      flex: 0 0 auto;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 4px 10px;
+      border: 1px solid var(--border-light);
+      border-radius: 5px;
+      background: #f8fafc;
+      color: var(--navy-mid);
+      font-size: 11px;
+      font-weight: 700;
+      line-height: 1.4;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+
+    .top-link:hover {
+      border-color: var(--cobalt);
+      background: #eff6ff;
+      text-decoration: none;
+    }
+
     .nav-links {
       display: flex;
       flex-wrap: wrap;
@@ -763,10 +786,14 @@
 
     .contact-grid {
       display: grid;
-      grid-template-columns: 112px 1fr;
+      grid-template-columns: 112px minmax(0, 1fr);
       row-gap: 5px;
       column-gap: 10px;
       font-size: 12.5px;
+    }
+
+    .contact-grid > * {
+      min-width: 0;
     }
 
     .contact-label {
@@ -777,6 +804,7 @@
     .contact-val {
       color: var(--slate-text);
       font-weight: 500;
+      overflow-wrap: anywhere;
     }
 
     .contact-val a {
@@ -868,8 +896,9 @@
 
     .section-header {
       display: flex;
-      align-items: baseline;
+      align-items: center;
       justify-content: space-between;
+      gap: 12px;
       border-bottom: 2px solid var(--navy-dark);
       padding-bottom: 5px;
       margin-bottom: 14px;
@@ -1138,7 +1167,7 @@
             <div class="p-contact-left">
               <span class="p-contact-lbl">Primary Email</span>
               <span class="p-contact-val">
-                <a href="mailto:vincentian.b468@gmail.com">vincentian.b468@gmail.com/a>
+                <a href="mailto:vincentian.b468@gmail.com">vincentian.b468@gmail.com</a>
               </span>
             </div>
             <button type="button" class="btn-copy" onclick="copyText('vincentian.b468@gmail.com', this)">Copy Email</button>
@@ -1474,7 +1503,7 @@
         <div id="r-profile">
           <div class="section-header">
             <h2 class="section-title">Leadership Profile</h2>
-            <a href="#top-bar" class="top-link" onclick="window.scrollTo({ top: 0, behavior: 'smooth' }); return false;">Top &uarr;</a>
+            <a href="#top-bar" class="top-link" onclick="scrollToTop(); return false;">Top &uarr;</a>
           </div>
 
           <table class="data-table">
@@ -1524,7 +1553,7 @@
       <div>
         <div class="section-header">
           <h2 class="section-title">Professional Leadership Experience</h2>
-          <a href="#top-bar" class="top-link" onclick="window.scrollTo({ top: 0, behavior: 'smooth' }); return false;">Top &uarr;</a>
+          <a href="#top-bar" class="top-link" onclick="scrollToTop(); return false;">Top &uarr;</a>
         </div>
 
         <article class="role-block">
@@ -1611,7 +1640,7 @@
         <div id="r-competencies">
           <div class="section-header">
             <h2 class="section-title">Core Leadership Competencies</h2>
-            <a href="#top-bar" class="top-link" onclick="window.scrollTo({ top: 0, behavior: 'smooth' }); return false;">Top &uarr;</a>
+            <a href="#top-bar" class="top-link" onclick="scrollToTop(); return false;">Top &uarr;</a>
           </div>
 
           <table class="data-table">
@@ -1653,7 +1682,7 @@
         <div id="r-education">
           <div class="section-header">
             <h2 class="section-title">Academic Credentials</h2>
-            <a href="#top-bar" class="top-link" onclick="window.scrollTo({ top: 0, behavior: 'smooth' }); return false;">Top &uarr;</a>
+            <a href="#top-bar" class="top-link" onclick="scrollToTop(); return false;">Top &uarr;</a>
           </div>
 
           <table class="data-table">
@@ -1696,7 +1725,7 @@
       <div>
         <div class="section-header">
           <h2 class="section-title">Direct Contact &amp; Recruiter Channels</h2>
-          <a href="#top-bar" class="top-link" onclick="window.scrollTo({ top: 0, behavior: 'smooth' }); return false;">Top &uarr;</a>
+          <a href="#top-bar" class="top-link" onclick="scrollToTop(); return false;">Top &uarr;</a>
         </div>
 
         <div class="contact-callout">
@@ -1780,12 +1809,11 @@
       window.toggleView = function () {
         isResumeView = !isResumeView;
         syncViewState();
-        const topBar = document.getElementById('top-bar');
-        if (topBar) {
-          topBar.scrollIntoView({ behavior: 'smooth', block: 'start' });
-        } else {
-          window.scrollTo({ top: 0, behavior: 'smooth' });
-        }
+        window.scrollToTop();
+      };
+
+      window.scrollToTop = function () {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
       };
 
       window.showKpiDetail = function (index, btnEl) {
