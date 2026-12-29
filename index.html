@@ -796,28 +796,9 @@
       min-width: 0;
     }
 
-    .contact-card {
-      grid-column: 1 / -1;
-      display: grid;
-      grid-template-columns: minmax(145px, 0.8fr) minmax(0, 1.5fr) auto;
-      align-items: center;
-      gap: 8px 12px;
-      min-width: 0;
-      padding: 8px 10px;
-      border: 1px solid var(--border-light);
-      background-color: #ffffff;
-    }
-
     .contact-label {
       font-weight: 700;
       color: var(--navy-dark);
-    }
-
-    .contact-value {
-      min-width: 0;
-      color: var(--cobalt);
-      font-weight: 600;
-      overflow-wrap: anywhere;
     }
 
     .contact-val {
@@ -828,19 +809,6 @@
 
     .contact-val a {
       font-weight: 600;
-    }
-
-    .copy-btn {
-      padding: 4px 8px;
-      border: 1px solid var(--border-light);
-      border-radius: 4px;
-      background-color: #f8fafc;
-      color: var(--navy-mid);
-      font: inherit;
-      font-size: 11px;
-      font-weight: 700;
-      white-space: nowrap;
-      cursor: pointer;
     }
 
     .divider-pipe {
@@ -1077,9 +1045,6 @@
       #portfolio-view {
         display: none !important;
       }
-      .copy-btn {
-        display: none !important;
-      }
       #resume-view {
         display: block !important;
       }
@@ -1121,12 +1086,6 @@
       }
       .contact-grid {
         grid-template-columns: 1fr;
-      }
-      .contact-card {
-        grid-template-columns: minmax(0, 1fr) auto;
-      }
-      .contact-card .contact-label {
-        grid-column: 1 / -1;
       }
     }
   </style>
@@ -1482,28 +1441,24 @@
                 <a href="tel:+639423362522">+63 942 336 2522</a> (Int'l)
               </div>
 
-              <div class="contact-card">
-                <div class="contact-label">PRIMARY EMAIL</div>
-                <a href="mailto:vincentian.b468@gmail.com" class="contact-value">vincentian.b468@gmail.com</a>
-                <button type="button" class="copy-btn">Copy Email</button>
+              <div class="contact-label">Primary Email:</div>
+              <div class="contact-val">
+                <a href="mailto:vincentian.b468@gmail.com">vincentian.b468@gmail.com</a>
               </div>
 
-              <div class="contact-card">
-                <div class="contact-label">ALTERNATIVE EMAIL</div>
-                <a href="mailto:jonlasat1@gmail.com" class="contact-value">jonlasat1@gmail.com</a>
-                <button type="button" class="copy-btn">Copy Email</button>
+              <div class="contact-label">Alt. Email:</div>
+              <div class="contact-val">
+                <a href="mailto:jonlasat1@gmail.com">jonlasat1@gmail.com</a>
               </div>
 
-              <div class="contact-card">
-                <div class="contact-label">LINKEDIN</div>
-                <a href="https://www.linkedin.com/in/vincent-ian-abulucion-2bb568367/" class="contact-value">linkedin.com/in/vincent-ian-abulucion-2bb568367</a>
-                <button type="button" class="copy-btn">Copy URL</button>
+              <div class="contact-label">LinkedIn:</div>
+              <div class="contact-val">
+                <a href="https://www.linkedin.com/in/vincent-ian-abulucion-2bb568367/" target="_blank" rel="noopener noreferrer">linkedin.com/in/vincent-ian-abulucion-2bb568367</a>
               </div>
 
-              <div class="contact-card">
-                <div class="contact-label">WEB PORTFOLIO</div>
-                <a href="https://vincentmirana10-tech.github.io/gmva/" target="_blank" rel="noopener noreferrer" class="contact-value">gmva portfolio</a>
-                <button type="button" class="copy-btn">Copy URL</button>
+              <div class="contact-label">Web Portfolio:</div>
+              <div class="contact-val">
+                <a href="https://vincentmirana10-tech.github.io/gmva/" target="_blank" rel="noopener noreferrer">gmva portfolio</a>
               </div>
             </div>
           </div>
