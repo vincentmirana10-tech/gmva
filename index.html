@@ -880,14 +880,8 @@
       font-size: 18px;
       font-weight: 700;
       color: var(--navy-dark);
-    }
-
-    <a href="#top-bar" class="top-link" onclick="window.scrollTo({ top: 0, behavior: 'smooth' }); return false;">Top &uarr;</a>
-      font-size: 11px;
-      font-weight: 700;
-      color: var(--navy-mid);
-    }
-
+    }                 
+    
     .data-table {
       width: 100%;
       border-collapse: collapse;
@@ -1418,35 +1412,40 @@
                 <a href="tel:+639423362522">+63 942 336 2522</a> (Int'l)
               </div>
 
-              <div class="contact-label">Primary Email:</div>
-              <div class="contact-val">
-                <a href="mailto:vincentian.b468@gmail.com">vincentian.b468@gmail.com</a>
+              <div class="contact-card">
+                <div class="contact-label">PRIMARY EMAIL</div>
+                <a href="mailto:vincentian.b468@gmail.com" class="contact-value">vincentian.b468@gmail.com</a>
+                <button type="button" class="copy-btn">Copy Email</button>
               </div>
 
-              <div class="contact-label">Alt. Email:</div>
-              <div class="contact-val">
-                <a href="mailto:jonlasat1@gmail.com">jonlasat1@gmail.com</a>
+              <div class="contact-card">
+                <div class="contact-label">ALTERNATIVE EMAIL</div>
+                <a href="mailto:jonlasat1@gmail.com" class="contact-value">jonlasat1@gmail.com</a>
+                <button type="button" class="copy-btn">Copy Email</button>
               </div>
 
-              <div class="contact-label">LinkedIn:</div>
-              <div class="contact-val">
-                <a href="https://ph.linkedin.com/in/vincent-ian-abulucion-2bb568367" target="_blank" rel="noopener noreferrer">ph.linkedin.com/in/vincent-ian-abulucion-2bb568367</a>
+              <div class="contact-card">
+                <div class="contact-label">LINKEDIN</div>
+                <a href="https://ph.linkedin.com/in/vincent-ian-abulucion-2bb568367" class="contact-value">ph.linkedin.com/in/vincent-ian-abulucion-2bb568367</a>
+                <button type="button" class="copy-btn">Copy URL</button>
               </div>
 
-              <div class="contact-label">Web Portfolio:</div>
-              <div class="contact-val">
-                <a href="https://vincentmirana10-tech.github.io/gmva/" target="_blank" rel="noopener noreferrer">https://vincentmirana10-tech.github.io/gmva/</a>
+              <div class="contact-card">
+                <div class="contact-label">WEB PORTFOLIO</div>
+                <a href="https://vincentmirana10-tech.github.io/gmva/" target="_blank" rel="noopener noreferrer" class="contact-value">gmva portfolio</a>
+                <button type="button" class="copy-btn">Copy URL</button>
               </div>
             </div>
           </div>
 
           <div class="portrait-box" onclick="document.getElementById('photo-input').click()" title="Click to upload your headshot photo">
-            <img id="resume-photo-img" src="Photoassets/Avatar.830x1035-removebg-preview.png" alt="Vincent Ian Abulucion" onload="this.style.display='block'; document.getElementById('resume-photo-placeholder').style.display='none';" onerror="this.style.display='none'; document.getElementById('resume-photo-placeholder').style.display='block';" />
+            <img id="resume-photo-img" src="Photoassets/Avatar.830x1035-removebg-preview.png" alt="Vincent Ian Abulucion" onload="this.style.display='block';var p=document.getElementById('resume-photo-placeholder');if(p)p.style.display='none';">
             <div class="portrait-placeholder" id="resume-photo-placeholder">
-              <strong>VA</strong>
+              <strong>VA</strong>             
               Click to add<br/>your portrait
-            </div>
+            </div>  
           </div>
+          
         </div>
 
         <p class="summary-text">
